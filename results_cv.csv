@@ -1,0 +1,13 @@
+dataset,scenario,model,accuracy,accuracy_std,f1,roc_auc,roc_auc_std
+Math,"A: with G1,G2",Logistic Regression,0.921,0.03,0.941,0.975,0.012
+Math,"A: with G1,G2",Decision Tree,0.884,0.036,0.913,0.919,0.034
+Math,"A: with G1,G2",Random Forest (default),0.905,0.033,0.929,0.972,0.013
+Math,"B: without G1,G2",Logistic Regression,0.685,0.032,0.782,0.673,0.044
+Math,"B: without G1,G2",Decision Tree,0.683,0.033,0.782,0.578,0.067
+Math,"B: without G1,G2",Random Forest (default),0.695,0.034,0.801,0.692,0.045
+Portuguese,"A: with G1,G2",Logistic Regression,0.919,0.022,0.953,0.952,0.018
+Portuguese,"A: with G1,G2",Decision Tree,0.918,0.015,0.952,0.878,0.045
+Portuguese,"A: with G1,G2",Random Forest (default),0.927,0.015,0.958,0.968,0.011
+Portuguese,"B: without G1,G2",Logistic Regression,0.846,0.013,0.912,0.788,0.048
+Portuguese,"B: without G1,G2",Decision Tree,0.827,0.027,0.899,0.716,0.081
+Portuguese,"B: without G1,G2",Random Forest (default),0.848,0.009,0.916,0.839,0.026

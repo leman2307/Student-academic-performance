@@ -1,0 +1,5 @@
+,accuracy,accuracy,roc_auc,roc_auc,f1,f1,fail_recall,fail_recall
+scenario,"A: with G1,G2","B: without G1,G2","A: with G1,G2","B: without G1,G2","A: with G1,G2","B: without G1,G2","A: with G1,G2","B: without G1,G2"
+dataset,,,,,,,,
+Math,0.886,0.671,0.942,0.626,0.909,0.783,0.962,0.231
+Portuguese,0.892,0.792,0.932,0.648,0.937,0.88,0.6,0.2
